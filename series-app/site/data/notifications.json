@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "updated": "2026-11-30T00:06:19.258Z",
+  "updated": "2026-11-30T08:07:14.701Z",
   "items": [
+    {
+      "id": "series-taynyy-gorod-2026-2026-11-30-10:00",
+      "category": "episodes",
+      "title": "Тайный город: вышла 5 серия",
+      "body": "ТНТ, Кинопоиск · Сезон 1 · сегодня, понедельник",
+      "route": "#/module/cinema/s/taynyy-gorod-2026",
+      "at": "2026-11-30T11:07:00+03:00"
+    },
     {
       "id": "series-ocharovannye-2026-2026-11-28-10:00",
       "category": "episodes",
