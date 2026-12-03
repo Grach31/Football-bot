@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "updated": "2026-12-02T07:57:12.411Z",
+  "updated": "2026-12-03T09:46:50.755Z",
   "items": [
+    {
+      "id": "series-taynyy-gorod-2026-2026-12-03-10:00",
+      "category": "episodes",
+      "title": "Тайный город: вышла 8 серия (финал)",
+      "body": "ТНТ, Кинопоиск · Сезон 1 · сегодня, четверг",
+      "route": "#/module/cinema/s/taynyy-gorod-2026",
+      "at": "2026-12-03T12:46:00+03:00"
+    },
     {
       "id": "series-taynyy-gorod-2026-2026-12-02-10:00",
       "category": "episodes",
