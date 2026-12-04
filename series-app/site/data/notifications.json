@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "updated": "2026-12-04T15:54:02.895Z",
+  "updated": "2026-12-04T22:55:24.854Z",
   "items": [
+    {
+      "id": "series-stavka-na-lyubov-2026-12-04-19:00",
+      "category": "episodes",
+      "title": "Ставка на любовь: вышла 8 серия",
+      "body": "Пятница! · Сезон 3 · сегодня, пятница, в 19:00",
+      "route": "#/module/cinema/s/stavka-na-lyubov",
+      "at": "2026-12-04T23:59:00+03:00"
+    },
     {
       "id": "series-tyazhelyy-lyuks-2026-2026-12-04-10:00",
       "category": "episodes",
