@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "items": [
     {
       "id": "13-dney-13-nochey-2025",
@@ -31,7 +31,7 @@
         "identity": "13jours13nuits:2025",
         "url": "https://www.themoviedb.org/movie/1254135",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "archive_release_key": "",
       "viewing_shared": true
@@ -46,7 +46,7 @@
       "note": "Фильм Кристофера Нолана. Цифровой релиз и Blu-ray за рубежом 17 ноября 2026 (по данным Variety). Дата на российских сервисах не объявлена.",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-05T21:16:11.673Z",
+        "checkedAt": "2026-12-07T00:59:51.092Z",
         "schema": 2,
         "candidates": [
           {
@@ -83,14 +83,44 @@
             "title": "Одиссея Петра",
             "original": "Одиссея Петра",
             "year": 2018
-          }
-        ],
-        "issues": [
+          },
           {
             "provider": "kinopoisk",
-            "code": "provider_http_402"
+            "id": 5238462,
+            "title": "Река — одиссея жизни",
+            "original": "The River — Odyssey of Life",
+            "year": 2013
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 6385370,
+            "title": "Одиссея",
+            "original": "The Odyssey",
+            "year": 2026
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 146365,
+            "title": "Одиссея Жака Кусто: Мир без солнца",
+            "original": "Le Monde sans soleil",
+            "year": 1964
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 42729,
+            "title": "Одиссея капитана Блада",
+            "original": "",
+            "year": 1991
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 139126,
+            "title": "BBC: Космическая одиссея. Путешествие по галактике",
+            "original": "Space Odyssey: Voyage to the Planets",
+            "year": 2004
           }
-        ]
+        ],
+        "issues": []
       }
     },
     {
@@ -102,7 +132,7 @@
       "note": "Премьера на Твоё. С Марком Уолбергом и Яхьей Абдул-Матином II.",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-05T21:16:11.673Z",
+        "checkedAt": "2026-12-07T00:59:51.092Z",
         "schema": 2,
         "candidates": [
           {
@@ -139,14 +169,44 @@
             "title": "Любой ценой",
             "original": "Whatever It Takes",
             "year": 2000
-          }
-        ],
-        "issues": [
+          },
           {
             "provider": "kinopoisk",
-            "code": "provider_http_402"
+            "id": 5447062,
+            "title": "Свое гнездо, любой ценой",
+            "original": "Ұялам, но үй алам",
+            "year": 2024
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 5308994,
+            "title": "Дубай любой ценой",
+            "original": "",
+            "year": 2023
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 88721,
+            "title": "Следствие ведут знатоки: Любой ценой",
+            "original": "",
+            "year": 1977
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 726794,
+            "title": "Любой ценой",
+            "original": "Hell or High Water",
+            "year": 2016
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 9806,
+            "title": "Любой ценой",
+            "original": "Ad ogni costo",
+            "year": 1967
           }
-        ]
+        ],
+        "issues": []
       }
     },
     {
@@ -158,7 +218,7 @@
       "note": "Дату и точное название фильма нужно уточнить: под этим названием несколько проектов.",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-05T21:16:11.673Z",
+        "checkedAt": "2026-12-07T00:59:51.092Z",
         "schema": 2,
         "candidates": [
           {
@@ -195,14 +255,44 @@
             "title": "Ноктюрн 1931 года",
             "original": "Ноктюрн 1931 года",
             "year": 1989
-          }
-        ],
-        "issues": [
+          },
           {
             "provider": "kinopoisk",
-            "code": "provider_http_402"
+            "id": 58246,
+            "title": "Индийский ноктюрн",
+            "original": "Nocturne indien",
+            "year": 1989
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 453163,
+            "title": "Ноктюрн",
+            "original": "",
+            "year": 1966
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 11794,
+            "title": "Ноктюрн",
+            "original": "Nocturne",
+            "year": 1946
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 22603,
+            "title": "Ноктюрн",
+            "original": "Nocturne",
+            "year": 1980
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 1311855,
+            "title": "Ноктюрн",
+            "original": "Nocturne",
+            "year": 2020
           }
-        ]
+        ],
+        "issues": []
       }
     },
     {
@@ -226,7 +316,7 @@
         "identity": "знакомствосфакераминоваяглава:",
         "url": "https://www.themoviedb.org/movie/1400336",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -239,7 +329,7 @@
       "note": "Фильм Дэвида Литча (Amazon MGM Studios), мировая премьера 4 сентября 2026. Появление на российских сервисах уточню.",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-05T21:16:11.673Z",
+        "checkedAt": "2026-12-07T00:59:51.092Z",
         "schema": 2,
         "candidates": [
           {
@@ -255,14 +345,30 @@
             "title": "Как ограбить банк",
             "original": "How to Rob a Bank",
             "year": 2007
-          }
-        ],
-        "issues": [
+          },
           {
             "provider": "kinopoisk",
-            "code": "provider_http_402"
+            "id": 252820,
+            "title": "Как ограбить банк",
+            "original": "How to Rob a Bank (and 10 Tips to Actually Get Away with It)",
+            "year": 2007
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 7708133,
+            "title": "Как ограбить банк",
+            "original": "How to Rob a Bank",
+            "year": 2026
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 6382694,
+            "title": "Как ограбить банк",
+            "original": "4 Kids Walk Into a Bank",
+            "year": 2026
           }
-        ]
+        ],
+        "issues": []
       },
       "watching": true,
       "archive_release_key": "",
@@ -278,7 +384,7 @@
       "note": "Фильм Marvel, мировая премьера в кино 18 декабря 2026. В России дата пока не объявлена.",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-05T21:16:11.673Z",
+        "checkedAt": "2026-12-07T00:59:51.092Z",
         "schema": 2,
         "candidates": [
           {
@@ -289,12 +395,7 @@
             "year": 2026
           }
         ],
-        "issues": [
-          {
-            "provider": "kinopoisk",
-            "code": "provider_http_402"
-          }
-        ]
+        "issues": []
       }
     },
     {
@@ -323,7 +424,7 @@
         "identity": "дюначастьтретья:",
         "url": "https://www.themoviedb.org/movie/1170608",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -347,7 +448,7 @@
         "identity": "голодныеигрырассветжатвы:",
         "url": "https://www.themoviedb.org/movie/1300968",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -370,7 +471,7 @@
         "identity": "черныйшелк:",
         "url": "https://www.themoviedb.org/movie/1550039",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -401,7 +502,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -413,7 +514,7 @@
       "added": "2026-10-23",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-05T21:16:11.673Z",
+        "checkedAt": "2026-12-07T00:59:51.092Z",
         "schema": 2,
         "candidates": [
           {
@@ -450,14 +551,44 @@
             "title": "The Foreigner",
             "original": "The Foreigner",
             "year": 2012
-          }
-        ],
-        "issues": [
+          },
           {
             "provider": "kinopoisk",
-            "code": "provider_http_402"
+            "id": 618287,
+            "title": "Иностранец",
+            "original": "The Foreigner",
+            "year": 2017
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 18828,
+            "title": "Иностранец",
+            "original": "The Foreigner",
+            "year": 2002
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 90993,
+            "title": "",
+            "original": "Phyllis and the Foreigner",
+            "year": 1915
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 661664,
+            "title": "Иностранец",
+            "original": "The Foreigner",
+            "year": 2012
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 857281,
+            "title": "",
+            "original": "The Foreigner",
+            "year": 2015
           }
-        ]
+        ],
+        "issues": []
       }
     },
     {
@@ -469,7 +600,7 @@
       "added": "2026-10-23",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-05T21:16:11.673Z",
+        "checkedAt": "2026-12-07T00:59:51.092Z",
         "schema": 2,
         "candidates": [
           {
@@ -506,14 +637,44 @@
             "title": "Made for Her: A Native American Fashion Film",
             "original": "Made for Her: A Native American Fashion Film",
             "year": 2026
-          }
-        ],
-        "issues": [
+          },
           {
             "provider": "kinopoisk",
-            "code": "provider_http_402"
+            "id": 837552,
+            "title": "Сделано в Америке",
+            "original": "American Made",
+            "year": 2017
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 829496,
+            "title": "",
+            "original": "American Made",
+            "year": 2003
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 7942,
+            "title": "",
+            "original": "American Made",
+            "year": 2003
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 877162,
+            "title": "",
+            "original": "American Made",
+            "year": 2014
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 1151635,
+            "title": "",
+            "original": "American Made",
+            "year": 2018
           }
-        ]
+        ],
+        "issues": []
       }
     },
     {
@@ -539,7 +700,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -557,51 +718,7 @@
         "managedDate": true,
         "region": "США",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z",
-        "status": "unresolved",
-        "candidates": [
-          {
-            "provider": "tmdb",
-            "id": 1949,
-            "title": "Зодиак",
-            "original": "Zodiac",
-            "year": 2007
-          },
-          {
-            "provider": "tmdb",
-            "id": 285135,
-            "title": "Зодиак: Предвестия апокалипсиса",
-            "original": "Zodiac",
-            "year": 2014
-          },
-          {
-            "provider": "tmdb",
-            "id": 455476,
-            "title": "Рыцари Зодиака",
-            "original": "Knights of the Zodiac",
-            "year": 2023
-          },
-          {
-            "provider": "tmdb",
-            "id": 11345,
-            "title": "Зодиак",
-            "original": "The Zodiac",
-            "year": 2005
-          },
-          {
-            "provider": "tmdb",
-            "id": 28721,
-            "title": "Zodiac Killer",
-            "original": "Zodiac Killer",
-            "year": 2005
-          }
-        ],
-        "issues": [
-          {
-            "provider": "kinopoisk",
-            "code": "provider_http_402"
-          }
-        ]
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -635,7 +752,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -661,7 +778,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -685,7 +802,7 @@
         "url": "https://www.themoviedb.org/movie/308266",
         "managedDate": true,
         "region": "RU",
-        "checkedAt": "2026-12-05T21:16:11.673Z",
+        "checkedAt": "2026-12-07T00:59:51.092Z",
         "schema": 2,
         "status": "unresolved",
         "candidates": [
@@ -723,14 +840,44 @@
             "title": "Ужасы войны",
             "original": "Dogs of War!",
             "year": 1923
-          }
-        ],
-        "issues": [
+          },
           {
             "provider": "kinopoisk",
-            "code": "provider_http_402"
+            "id": 602749,
+            "title": "Парни со стволами",
+            "original": "War Dogs",
+            "year": 2016
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 221835,
+            "title": "Собаки войны",
+            "original": "War Dogs",
+            "year": 1943
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 450277,
+            "title": "",
+            "original": "War Dogs of the Pacific",
+            "year": 2009
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 533527,
+            "title": "",
+            "original": "War Dogs",
+            "year": 1917
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 679348,
+            "title": "",
+            "original": "War Dogs",
+            "year": 2015
           }
-        ]
+        ],
+        "issues": []
       }
     },
     {
@@ -766,7 +913,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -784,7 +931,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -818,37 +965,7 @@
         "managedDate": true,
         "region": "Франция",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z",
-        "status": "unresolved",
-        "candidates": [
-          {
-            "provider": "tmdb",
-            "id": 311,
-            "title": "Однажды в Америке",
-            "original": "Once Upon a Time in America",
-            "year": 1984
-          },
-          {
-            "provider": "tmdb",
-            "id": 926319,
-            "title": "Once Upon a Time in America",
-            "original": "Once Upon a Time in America",
-            "year": 2020
-          },
-          {
-            "provider": "tmdb",
-            "id": 10620,
-            "title": "Американские приключения",
-            "original": "黃飛鴻之西域雄獅",
-            "year": 1997
-          }
-        ],
-        "issues": [
-          {
-            "provider": "kinopoisk",
-            "code": "provider_http_402"
-          }
-        ]
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -866,7 +983,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -900,7 +1017,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -918,51 +1035,7 @@
         "managedDate": true,
         "region": "Австралия",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z",
-        "status": "unresolved",
-        "candidates": [
-          {
-            "provider": "tmdb",
-            "id": 1726,
-            "title": "Железный человек",
-            "original": "Iron Man",
-            "year": 2008
-          },
-          {
-            "provider": "tmdb",
-            "id": 10138,
-            "title": "Железный человек 2",
-            "original": "Iron Man 2",
-            "year": 2010
-          },
-          {
-            "provider": "tmdb",
-            "id": 68721,
-            "title": "Железный человек 3",
-            "original": "Iron Man 3",
-            "year": 2013
-          },
-          {
-            "provider": "tmdb",
-            "id": 9313,
-            "title": "Человек в железной маске",
-            "original": "The Man in the Iron Mask",
-            "year": 1998
-          },
-          {
-            "provider": "tmdb",
-            "id": 97430,
-            "title": "Железный кулак",
-            "original": "The Man with the Iron Fists",
-            "year": 2012
-          }
-        ],
-        "issues": [
-          {
-            "provider": "kinopoisk",
-            "code": "provider_http_402"
-          }
-        ]
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -1014,7 +1087,7 @@
         "url": "https://www.themoviedb.org/movie/1724",
         "managedDate": true,
         "region": "US",
-        "checkedAt": "2026-12-05T21:16:11.673Z",
+        "checkedAt": "2026-12-07T00:59:51.092Z",
         "schema": 2,
         "status": "unresolved",
         "candidates": [
@@ -1052,14 +1125,44 @@
             "title": "Невероятный Халк: Испытание",
             "original": "The Trial of the Incredible Hulk",
             "year": 1989
-          }
-        ],
-        "issues": [
+          },
           {
             "provider": "kinopoisk",
-            "code": "provider_http_402"
+            "id": 255380,
+            "title": "Невероятный Халк",
+            "original": "The Incredible Hulk",
+            "year": 2008
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 295724,
+            "title": "Невероятный Халк: Испытание",
+            "original": "The Trial of the Incredible Hulk",
+            "year": 1989
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 297724,
+            "title": "Смерть невероятного Халка",
+            "original": "The Death of the Incredible Hulk",
+            "year": 1990
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 327014,
+            "title": "Невероятный Халк: Возвращение",
+            "original": "The Incredible Hulk Returns",
+            "year": 1988
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 6531555,
+            "title": "",
+            "original": "The Incredible Hulk",
+            "year": 1977
           }
-        ]
+        ],
+        "issues": []
       }
     },
     {
@@ -1085,7 +1188,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -1103,7 +1206,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -1147,7 +1250,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -1165,7 +1268,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -1204,7 +1307,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -1230,7 +1333,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -1256,7 +1359,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -1282,7 +1385,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -1308,7 +1411,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -1334,7 +1437,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -1365,7 +1468,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -1383,51 +1486,7 @@
         "managedDate": true,
         "region": "Гонконг",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z",
-        "status": "unresolved",
-        "candidates": [
-          {
-            "provider": "tmdb",
-            "id": 284052,
-            "title": "Доктор Стрэндж",
-            "original": "Doctor Strange",
-            "year": 2016
-          },
-          {
-            "provider": "tmdb",
-            "id": 453395,
-            "title": "Доктор Стрэндж: В мультивселенной безумия",
-            "original": "Doctor Strange in the Multiverse of Madness",
-            "year": 2022
-          },
-          {
-            "provider": "tmdb",
-            "id": 14830,
-            "title": "Доктор Стрэндж и Тайна Ордена магов",
-            "original": "Doctor Strange",
-            "year": 2007
-          },
-          {
-            "provider": "tmdb",
-            "id": 84230,
-            "title": "The Strange Case of Doctor Rx",
-            "original": "The Strange Case of Doctor Rx",
-            "year": 1942
-          },
-          {
-            "provider": "tmdb",
-            "id": 448383,
-            "title": "Doctor Strange: The Score-Cerer Supreme",
-            "original": "Doctor Strange: The Score-Cerer Supreme",
-            "year": 2017
-          }
-        ],
-        "issues": [
-          {
-            "provider": "kinopoisk",
-            "code": "provider_http_402"
-          }
-        ]
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -1453,7 +1512,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -1487,7 +1546,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -1513,7 +1572,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -1531,51 +1590,7 @@
         "managedDate": true,
         "region": "США",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z",
-        "status": "unresolved",
-        "candidates": [
-          {
-            "provider": "tmdb",
-            "id": 284054,
-            "title": "Чёрная Пантера",
-            "original": "Black Panther",
-            "year": 2018
-          },
-          {
-            "provider": "tmdb",
-            "id": 505642,
-            "title": "Чёрная Пантера: Ваканда навеки",
-            "original": "Black Panther: Wakanda Forever",
-            "year": 2022
-          },
-          {
-            "provider": "tmdb",
-            "id": 1386618,
-            "title": "Черная Пантера 3",
-            "original": "Black Panther 3",
-            "year": 2028
-          },
-          {
-            "provider": "tmdb",
-            "id": 86841,
-            "title": "Black Panther",
-            "original": "Black Panther",
-            "year": 2010
-          },
-          {
-            "provider": "tmdb",
-            "id": 106876,
-            "title": "The Black Panther",
-            "original": "The Black Panther",
-            "year": 1977
-          }
-        ],
-        "issues": [
-          {
-            "provider": "kinopoisk",
-            "code": "provider_http_402"
-          }
-        ]
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -1614,7 +1629,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -1640,7 +1655,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -1666,7 +1681,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -1702,7 +1717,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -1733,7 +1748,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -1759,7 +1774,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -1785,7 +1800,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -1826,7 +1841,7 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -1867,7 +1882,7 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -1885,7 +1900,7 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -1944,30 +1959,7 @@
         "managedDate": true,
         "region": "Испания",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z",
-        "status": "unresolved",
-        "candidates": [
-          {
-            "provider": "tmdb",
-            "id": 617126,
-            "title": "Фантастическая четвёрка: Первые шаги",
-            "original": "The Fantastic 4: First Steps",
-            "year": 2025
-          },
-          {
-            "provider": "tmdb",
-            "id": 1516738,
-            "title": "Marvel Studios' The Fantastic Four: First Steps - World Premiere",
-            "original": "Marvel Studios' The Fantastic Four: First Steps - World Premiere",
-            "year": 2025
-          }
-        ],
-        "issues": [
-          {
-            "provider": "kinopoisk",
-            "code": "provider_http_402"
-          }
-        ]
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -2008,7 +2000,7 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -2054,7 +2046,7 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -2105,7 +2097,7 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -2123,7 +2115,7 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -2205,7 +2197,7 @@
         "identity": "spidermanbrandnewday:",
         "url": "https://www.themoviedb.org/movie/969681",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -2231,7 +2223,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -2243,7 +2235,7 @@
       "added": "2026-10-23",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-05T21:16:11.673Z",
+        "checkedAt": "2026-12-07T00:59:51.092Z",
         "schema": 2,
         "candidates": [
           {
@@ -2280,14 +2272,44 @@
             "title": "If You Can Catch Me",
             "original": "If You Can Catch Me",
             "year": null
-          }
-        ],
-        "issues": [
+          },
           {
             "provider": "kinopoisk",
-            "code": "provider_http_402"
+            "id": 324,
+            "title": "Поймай меня, если сможешь",
+            "original": "Catch Me If You Can",
+            "year": 2002
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 161187,
+            "title": "Смертельная игра",
+            "original": "Catch Me If You Can",
+            "year": 1998
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 2788,
+            "title": "Поймай меня, если сможешь",
+            "original": "Catch Me If You Can",
+            "year": 1989
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 1002942,
+            "title": "",
+            "original": "Catch Me If You Can",
+            "year": 1996
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 1147490,
+            "title": "",
+            "original": "Catch Me If You Can",
+            "year": 2018
           }
-        ]
+        ],
+        "issues": []
       }
     },
     {
@@ -2321,7 +2343,7 @@
         "url": "https://www.themoviedb.org/movie/106646",
         "managedDate": true,
         "region": "RU",
-        "checkedAt": "2026-12-05T21:16:11.673Z",
+        "checkedAt": "2026-12-07T00:59:51.092Z",
         "schema": 2,
         "status": "unresolved",
         "candidates": [
@@ -2352,14 +2374,23 @@
             "title": "The PM, the Playboy and the Wolf of Wall Street",
             "original": "The PM, the Playboy and the Wolf of Wall Street",
             "year": 2019
-          }
-        ],
-        "issues": [
+          },
           {
             "provider": "kinopoisk",
-            "code": "provider_http_402"
+            "id": 462682,
+            "title": "Волк с Уолл-стрит",
+            "original": "The Wolf of Wall Street",
+            "year": 2013
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 180137,
+            "title": "",
+            "original": "The Wolf of Wall Street",
+            "year": 1929
           }
-        ]
+        ],
+        "issues": []
       }
     },
     {
@@ -2390,7 +2421,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -2408,7 +2439,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -2434,7 +2465,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -2493,7 +2524,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -2505,7 +2536,7 @@
       "added": "2026-10-23",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-05T21:16:11.673Z",
+        "checkedAt": "2026-12-07T00:59:51.092Z",
         "schema": 2,
         "candidates": [
           {
@@ -2542,14 +2573,44 @@
             "title": "The Revenant Choir",
             "original": "The Revenant Choir",
             "year": null
-          }
-        ],
-        "issues": [
+          },
           {
             "provider": "kinopoisk",
-            "code": "provider_http_402"
+            "id": 522941,
+            "title": "Выживший",
+            "original": "The Revenant",
+            "year": 2015
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 968766,
+            "title": "Невиданный мир: Выживший",
+            "original": "A World Unseen: The Revenant",
+            "year": 2016
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 435378,
+            "title": "Мертвеход",
+            "original": "The Revenant",
+            "year": 2009
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 834247,
+            "title": "",
+            "original": "3010 Children of the Revenant",
+            "year": 2012
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 790572,
+            "title": "",
+            "original": "The Apostate: Call of the Revenant",
+            "year": 2015
           }
-        ]
+        ],
+        "issues": []
       }
     },
     {
@@ -2562,7 +2623,7 @@
       "note": "Фильм Гая Ричи 2026 (In the Grey).",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-05T21:16:11.673Z",
+        "checkedAt": "2026-12-07T00:59:51.092Z",
         "schema": 2,
         "candidates": [
           {
@@ -2599,14 +2660,44 @@
             "title": "The Small Woman in Grey",
             "original": "The Small Woman in Grey",
             "year": 2017
-          }
-        ],
-        "issues": [
+          },
           {
             "provider": "kinopoisk",
-            "code": "provider_http_402"
+            "id": 5437609,
+            "title": "Грязные деньги",
+            "original": "In the Grey",
+            "year": 2025
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 1282261,
+            "title": "Экстрасенс. Дело Софи",
+            "original": "They Live in the Grey",
+            "year": 2021
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 675675,
+            "title": "",
+            "original": "In the Grey",
+            "year": 2012
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 1410777,
+            "title": "",
+            "original": "In the Grey",
+            "year": 2019
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 4966408,
+            "title": "",
+            "original": "In the Grey Light",
+            "year": null
           }
-        ]
+        ],
+        "issues": []
       }
     },
     {
@@ -2624,7 +2715,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -2658,7 +2749,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -2676,7 +2767,7 @@
         "managedDate": true,
         "region": "WORLD",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [],
       "date": "2023-12-01"
@@ -2696,7 +2787,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -2735,7 +2826,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -2761,51 +2852,7 @@
         "managedDate": true,
         "region": "Великобритания",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z",
-        "status": "unresolved",
-        "candidates": [
-          {
-            "provider": "tmdb",
-            "id": 522627,
-            "title": "Джентльмены",
-            "original": "The Gentlemen",
-            "year": 2020
-          },
-          {
-            "provider": "tmdb",
-            "id": 8698,
-            "title": "Лига выдающихся джентльменов",
-            "original": "The League of Extraordinary Gentlemen",
-            "year": 2003
-          },
-          {
-            "provider": "tmdb",
-            "id": 1290486,
-            "title": "Веселые господа",
-            "original": "The Merry Gentlemen",
-            "year": 2024
-          },
-          {
-            "provider": "tmdb",
-            "id": 46724,
-            "title": "Лига джентльменов",
-            "original": "The League of Gentlemen",
-            "year": 1960
-          },
-          {
-            "provider": "tmdb",
-            "id": 1085003,
-            "title": "The Gentlemen",
-            "original": "The Gentlemen",
-            "year": 2009
-          }
-        ],
-        "issues": [
-          {
-            "provider": "kinopoisk",
-            "code": "provider_http_402"
-          }
-        ]
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -2823,7 +2870,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -2867,7 +2914,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -2885,51 +2932,7 @@
         "managedDate": true,
         "region": "Великобритания",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z",
-        "status": "unresolved",
-        "candidates": [
-          {
-            "provider": "tmdb",
-            "id": 107,
-            "title": "Большой куш",
-            "original": "Snatch",
-            "year": 2000
-          },
-          {
-            "provider": "tmdb",
-            "id": 1106095,
-            "title": "Snatch",
-            "original": "Snatch",
-            "year": 2023
-          },
-          {
-            "provider": "tmdb",
-            "id": 357659,
-            "title": "Создавая «Большой куш»",
-            "original": "Making 'Snatch'",
-            "year": 2001
-          },
-          {
-            "provider": "tmdb",
-            "id": 392334,
-            "title": "Operation Snatch",
-            "original": "Operation Snatch",
-            "year": 1962
-          },
-          {
-            "provider": "tmdb",
-            "id": 1526887,
-            "title": "Snatch",
-            "original": "Snatch",
-            "year": null
-          }
-        ],
-        "issues": [
-          {
-            "provider": "kinopoisk",
-            "code": "provider_http_402"
-          }
-        ]
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -2963,7 +2966,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -2994,7 +2997,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -3012,7 +3015,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -3066,7 +3069,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -3097,7 +3100,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -3123,7 +3126,7 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -3154,7 +3157,7 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -3185,7 +3188,7 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -3203,7 +3206,7 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -3247,7 +3250,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -3288,7 +3291,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -3329,7 +3332,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -3370,7 +3373,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -3396,7 +3399,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -3422,7 +3425,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -3448,7 +3451,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -3477,7 +3480,7 @@
         "url": "https://www.themoviedb.org/movie/77338",
         "managedDate": true,
         "region": "RU",
-        "checkedAt": "2026-12-05T21:16:11.673Z",
+        "checkedAt": "2026-12-07T00:59:51.092Z",
         "schema": 2,
         "status": "unresolved",
         "candidates": [
@@ -3503,12 +3506,7 @@
             "year": null
           }
         ],
-        "issues": [
-          {
-            "provider": "kinopoisk",
-            "code": "provider_http_402"
-          }
-        ]
+        "issues": []
       }
     },
     {
@@ -3534,51 +3532,7 @@
         "managedDate": true,
         "region": "Италия",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z",
-        "status": "unresolved",
-        "candidates": [
-          {
-            "provider": "tmdb",
-            "id": 550,
-            "title": "Бойцовский клуб",
-            "original": "Fight Club",
-            "year": 1999
-          },
-          {
-            "provider": "tmdb",
-            "id": 1213076,
-            "title": "Fight Club",
-            "original": "Fight Club",
-            "year": 2023
-          },
-          {
-            "provider": "tmdb",
-            "id": 347807,
-            "title": "Fight Club: Members Only",
-            "original": "Fight Club: Members Only",
-            "year": 2006
-          },
-          {
-            "provider": "tmdb",
-            "id": 883656,
-            "title": "GCW Fight Club",
-            "original": "GCW Fight Club",
-            "year": 2021
-          },
-          {
-            "provider": "tmdb",
-            "id": 1656143,
-            "title": "MDK Fight Club 2026",
-            "original": "MDK Fight Club 2026",
-            "year": 2026
-          }
-        ],
-        "issues": [
-          {
-            "provider": "kinopoisk",
-            "code": "provider_http_402"
-          }
-        ]
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -3596,7 +3550,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -3626,12 +3580,12 @@
           "region": "RU"
         },
         {
-          "date": "2008-12-23",
+          "date": "2002-08-28",
           "type": 5,
           "region": "RU"
         },
         {
-          "date": "2002-08-28",
+          "date": "2008-12-23",
           "type": 5,
           "region": "RU"
         }
@@ -3645,7 +3599,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -3681,7 +3635,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -3707,30 +3661,7 @@
         "managedDate": true,
         "region": "США",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z",
-        "status": "unresolved",
-        "candidates": [
-          {
-            "provider": "tmdb",
-            "id": 673,
-            "title": "Гарри Поттер и узник Азкабана",
-            "original": "Harry Potter and the Prisoner of Azkaban",
-            "year": 2004
-          },
-          {
-            "provider": "tmdb",
-            "id": 1803114,
-            "title": "Harry Potter And The Prisoner Of Azkaban",
-            "original": "Harry Potter And The Prisoner Of Azkaban",
-            "year": null
-          }
-        ],
-        "issues": [
-          {
-            "provider": "kinopoisk",
-            "code": "provider_http_402"
-          }
-        ]
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -3766,7 +3697,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -3802,7 +3733,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -3833,7 +3764,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -3851,7 +3782,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -3887,7 +3818,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -3936,7 +3867,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -3972,7 +3903,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -4008,7 +3939,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -4039,7 +3970,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -4070,7 +4001,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -4096,7 +4027,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -4122,44 +4053,7 @@
         "managedDate": true,
         "region": "Канада",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z",
-        "status": "unresolved",
-        "candidates": [
-          {
-            "provider": "tmdb",
-            "id": 546554,
-            "title": "Достать ножи",
-            "original": "Knives Out",
-            "year": 2019
-          },
-          {
-            "provider": "tmdb",
-            "id": 661374,
-            "title": "Достать ножи: Стеклянная луковица",
-            "original": "Glass Onion: A Knives Out Mystery",
-            "year": 2022
-          },
-          {
-            "provider": "tmdb",
-            "id": 812583,
-            "title": "Достать ножи: Воскрешение покойника",
-            "original": "Wake Up Dead Man: A Knives Out Mystery",
-            "year": 2025
-          },
-          {
-            "provider": "tmdb",
-            "id": 481638,
-            "title": "Knives out",
-            "original": "Knives out",
-            "year": 2016
-          }
-        ],
-        "issues": [
-          {
-            "provider": "kinopoisk",
-            "code": "provider_http_402"
-          }
-        ]
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -4177,7 +4071,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -4211,7 +4105,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -4237,7 +4131,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -4263,7 +4157,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -4289,7 +4183,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -4307,44 +4201,7 @@
         "managedDate": true,
         "region": "США",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z",
-        "status": "unresolved",
-        "candidates": [
-          {
-            "provider": "tmdb",
-            "id": 500,
-            "title": "Бешеные псы",
-            "original": "Reservoir Dogs",
-            "year": 1992
-          },
-          {
-            "provider": "tmdb",
-            "id": 443129,
-            "title": "Reservoir Dogs",
-            "original": "Reservoir Dogs",
-            "year": 1991
-          },
-          {
-            "provider": "tmdb",
-            "id": 754721,
-            "title": "Reservoir Dogs Revisited",
-            "original": "Reservoir Dogs Revisited",
-            "year": 2005
-          },
-          {
-            "provider": "tmdb",
-            "id": 710198,
-            "title": "Reservoir Dogs: Playing It Fast & Loose",
-            "original": "Reservoir Dogs: Playing It Fast & Loose",
-            "year": 2006
-          }
-        ],
-        "issues": [
-          {
-            "provider": "kinopoisk",
-            "code": "provider_http_402"
-          }
-        ]
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -4377,7 +4234,7 @@
         "url": "https://www.themoviedb.org/movie/87428",
         "managedDate": true,
         "region": "RU",
-        "checkedAt": "2026-12-05T21:16:11.673Z",
+        "checkedAt": "2026-12-07T00:59:51.092Z",
         "schema": 2,
         "status": "unresolved",
         "candidates": [
@@ -4415,14 +4272,44 @@
             "title": "That's My Boy",
             "original": "That's My Boy",
             "year": 2015
-          }
-        ],
-        "issues": [
+          },
           {
             "provider": "kinopoisk",
-            "code": "provider_http_402"
+            "id": 462884,
+            "title": "Папа-досвидос",
+            "original": "That's My Boy",
+            "year": 2012
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 1180,
+            "title": "",
+            "original": "That's My Boy",
+            "year": 1932
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 20393,
+            "title": "Это мой парень",
+            "original": "That's My Boy",
+            "year": 1951
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 1393686,
+            "title": "",
+            "original": "That's My Boy",
+            "year": null
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 4765549,
+            "title": "",
+            "original": "That's My Boy!",
+            "year": 2020
           }
-        ]
+        ],
+        "issues": []
       }
     },
     {
@@ -4446,7 +4333,7 @@
         "identity": "рождениеимперии:",
         "url": "https://www.themoviedb.org/movie/999592",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "watching": true,
       "archive_release_key": "",
@@ -4462,7 +4349,7 @@
       "note": "Дата по Лайфхакеру; площадка не названа.",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-05T21:16:11.673Z",
+        "checkedAt": "2026-12-07T00:59:51.092Z",
         "schema": 2,
         "candidates": [
           {
@@ -4478,14 +4365,30 @@
             "title": "Отель «У погибшего альпиниста»",
             "original": "Hukkunud Alpinisti hotell",
             "year": 1979
-          }
-        ],
-        "issues": [
+          },
           {
             "provider": "kinopoisk",
-            "code": "provider_http_402"
+            "id": 44646,
+            "title": "Отель «У погибшего альпиниста»",
+            "original": "",
+            "year": 1979
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 1105420,
+            "title": "Отель «У погибшего альпиниста»",
+            "original": "Hotel pod poległym alpinistą",
+            "year": 1976
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 4291584,
+            "title": "Отель «У погибшего альпиниста»",
+            "original": "",
+            "year": null
           }
-        ]
+        ],
+        "issues": []
       }
     },
     {
@@ -4497,7 +4400,7 @@
       "note": "Оценка Кинопоиска 7,7 (топ-250 фильмов).",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-05T21:16:11.673Z",
+        "checkedAt": "2026-12-07T00:59:51.092Z",
         "schema": 2,
         "candidates": [
           {
@@ -4520,14 +4423,44 @@
             "title": "Отступники",
             "original": "The Opportunists",
             "year": 2000
-          }
-        ],
-        "issues": [
+          },
           {
             "provider": "kinopoisk",
-            "code": "provider_http_402"
+            "id": 81314,
+            "title": "Отступники",
+            "original": "The Departed",
+            "year": 2006
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 4550,
+            "title": "Отступники",
+            "original": "The Opportunists",
+            "year": 1999
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 94170,
+            "title": "Отступники",
+            "original": "The Defectors",
+            "year": 2001
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 201736,
+            "title": "Отступники",
+            "original": "Renegades",
+            "year": 1946
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 231354,
+            "title": "Оклахомские отступники",
+            "original": "Oklahoma Renegades",
+            "year": 1940
           }
-        ]
+        ],
+        "issues": []
       }
     },
     {
@@ -4557,7 +4490,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -4581,7 +4514,7 @@
         "identity": "бумажныйтигр:",
         "url": "https://www.themoviedb.org/movie/1381273",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -4592,7 +4525,7 @@
       "added": "2026-10-26",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-05T21:16:11.673Z",
+        "checkedAt": "2026-12-07T00:59:51.092Z",
         "schema": 2,
         "candidates": [
           {
@@ -4629,14 +4562,44 @@
             "title": "Золотая дюна",
             "original": "Золотая дюна",
             "year": 2021
-          }
-        ],
-        "issues": [
+          },
           {
             "provider": "kinopoisk",
-            "code": "provider_http_402"
+            "id": 4540126,
+            "title": "Дюна: Часть вторая",
+            "original": "Dune: Part Two",
+            "year": 2024
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 742858,
+            "title": "«Дюна» Ходоровского",
+            "original": "Jodorowsky's Dune",
+            "year": 2013
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 409424,
+            "title": "Дюна",
+            "original": "Dune: Part One",
+            "year": 2021
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 2882,
+            "title": "Дюна",
+            "original": "Dune",
+            "year": 1984
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 5078981,
+            "title": "Золотая дюна",
+            "original": "",
+            "year": 2021
           }
-        ]
+        ],
+        "issues": []
       }
     },
     {
@@ -4661,7 +4624,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -4686,7 +4649,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -4697,7 +4660,7 @@
       "added": "2026-10-26",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-05T21:16:11.673Z",
+        "checkedAt": "2026-12-07T00:59:51.092Z",
         "schema": 2,
         "candidates": [
           {
@@ -4734,14 +4697,44 @@
             "title": "Гнев отца",
             "original": "Гнев отца",
             "year": 1975
-          }
-        ],
-        "issues": [
+          },
           {
             "provider": "kinopoisk",
-            "code": "provider_http_402"
+            "id": 346,
+            "title": "12 разгневанных мужчин",
+            "original": "12 Angry Men",
+            "year": 1956
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 6889,
+            "title": "Гнев",
+            "original": "Man on Fire",
+            "year": 2004
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 85566,
+            "title": "12 разгневанных мужчин",
+            "original": "12 Angry Men",
+            "year": 1997
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 36631,
+            "title": "Трое разгневанных мужчин",
+            "original": "Tridev",
+            "year": 1989
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 8206,
+            "title": "Агирре, гнев божий",
+            "original": "Aguirre, der Zorn Gottes",
+            "year": 1972
           }
-        ]
+        ],
+        "issues": []
       }
     },
     {
@@ -4760,7 +4753,7 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -4795,51 +4788,7 @@
         "managedDate": true,
         "region": "Нидерланды",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z",
-        "status": "unresolved",
-        "candidates": [
-          {
-            "provider": "tmdb",
-            "id": 1377237,
-            "title": "Курьер",
-            "original": "Runner",
-            "year": 2026
-          },
-          {
-            "provider": "tmdb",
-            "id": 78,
-            "title": "Бегущий по лезвию",
-            "original": "Blade Runner",
-            "year": 1982
-          },
-          {
-            "provider": "tmdb",
-            "id": 335984,
-            "title": "Бегущий по лезвию 2049",
-            "original": "Blade Runner 2049",
-            "year": 2017
-          },
-          {
-            "provider": "tmdb",
-            "id": 198663,
-            "title": "Бегущий в лабиринте",
-            "original": "The Maze Runner",
-            "year": 2014
-          },
-          {
-            "provider": "tmdb",
-            "id": 1386315,
-            "title": "Бегущая",
-            "original": "The Runner",
-            "year": 2026
-          }
-        ],
-        "issues": [
-          {
-            "provider": "kinopoisk",
-            "code": "provider_http_402"
-          }
-        ]
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -4874,7 +4823,7 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -4899,7 +4848,7 @@
         "url": "https://www.themoviedb.org/movie/1621552",
         "managedDate": true,
         "region": "MX",
-        "checkedAt": "2026-12-05T21:16:11.673Z",
+        "checkedAt": "2026-12-07T00:59:51.092Z",
         "schema": 2,
         "status": "unresolved",
         "candidates": [
@@ -4911,12 +4860,7 @@
             "year": 2026
           }
         ],
-        "issues": [
-          {
-            "provider": "kinopoisk",
-            "code": "provider_http_402"
-          }
-        ]
+        "issues": []
       }
     },
     {
@@ -4934,51 +4878,7 @@
         "identity": "tuner:2025",
         "url": "https://www.kinopoisk.ru/film/7518867/",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z",
-        "status": "unresolved",
-        "candidates": [
-          {
-            "provider": "tmdb",
-            "id": 1340206,
-            "title": "Настройщик",
-            "original": "Tuner",
-            "year": 2026
-          },
-          {
-            "provider": "tmdb",
-            "id": 1269815,
-            "title": "The Tuner",
-            "original": "The Tuner",
-            "year": 2023
-          },
-          {
-            "provider": "tmdb",
-            "id": 44502,
-            "title": "The Piano Tuner of Earthquakes",
-            "original": "The Piano Tuner of Earthquakes",
-            "year": 2005
-          },
-          {
-            "provider": "tmdb",
-            "id": 1543523,
-            "title": "The Piano Tuner",
-            "original": "The Piano Tuner",
-            "year": 2026
-          },
-          {
-            "provider": "tmdb",
-            "id": 381581,
-            "title": "The Piano Tuner",
-            "original": "The Piano Tuner",
-            "year": 1969
-          }
-        ],
-        "issues": [
-          {
-            "provider": "kinopoisk",
-            "code": "provider_http_402"
-          }
-        ]
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -5010,7 +4910,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -5040,7 +4940,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -5065,7 +4965,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -5076,7 +4976,7 @@
       "added": "2026-10-28",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-05T21:16:11.673Z",
+        "checkedAt": "2026-12-07T00:59:51.092Z",
         "schema": 2,
         "candidates": [
           {
@@ -5106,14 +5006,37 @@
             "title": "Mifune: The Last Samurai",
             "original": "Mifune: The Last Samurai",
             "year": 2016
-          }
-        ],
-        "issues": [
+          },
           {
             "provider": "kinopoisk",
-            "code": "provider_http_402"
+            "id": 6764,
+            "title": "Последний самурай",
+            "original": "The Last Samurai",
+            "year": 2003
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 1007463,
+            "title": "Мифунэ: Последний самурай",
+            "original": "Mifune: The Last Samurai",
+            "year": 2015
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 550803,
+            "title": "Оба: Последний самурай",
+            "original": "Taiheiyou no kiseki: Fokkusu to yobareta otoko",
+            "year": 2011
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 2289,
+            "title": "Последний самурай",
+            "original": "The Last Samurai",
+            "year": 1990
           }
-        ]
+        ],
+        "issues": []
       }
     },
     {
@@ -5138,7 +5061,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -5170,7 +5093,7 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -5199,7 +5122,7 @@
         "identity": "навар:",
         "url": "https://www.themoviedb.org/movie/1446602",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "watching": true,
       "archive_release_key": "",
@@ -5227,7 +5150,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -5238,7 +5161,7 @@
       "added": "2026-11-03",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-05T21:16:11.673Z",
+        "checkedAt": "2026-12-07T00:59:51.092Z",
         "schema": 2,
         "candidates": [
           {
@@ -5275,14 +5198,44 @@
             "title": "Убийца",
             "original": "The Killer",
             "year": 2023
-          }
-        ],
-        "issues": [
+          },
           {
             "provider": "kinopoisk",
-            "code": "provider_http_402"
+            "id": 373,
+            "title": "М убийца",
+            "original": "M - Eine Stadt sucht einen Mörder",
+            "year": 1931
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 532,
+            "title": "Наёмный убийца",
+            "original": "Dip huet seung hung",
+            "year": 1989
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 86760,
+            "title": "Убийца поневоле",
+            "original": "Badal",
+            "year": 2000
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 1398923,
+            "title": "Невидимый убийца",
+            "original": "Gonggisalin",
+            "year": 2022
+          },
+          {
+            "provider": "kinopoisk",
+            "id": 80777,
+            "title": "Самурай-убийца",
+            "original": "Samurai",
+            "year": 1965
           }
-        ]
+        ],
+        "issues": []
       }
     },
     {
@@ -5300,51 +5253,7 @@
         "identity": "idiots:2026",
         "url": "https://www.kinopoisk.ru/film/10465870/",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z",
-        "status": "unresolved",
-        "candidates": [
-          {
-            "provider": "tmdb",
-            "id": 445466,
-            "title": "Придурки",
-            "original": "Idiots",
-            "year": 2026
-          },
-          {
-            "provider": "tmdb",
-            "id": 20453,
-            "title": "Три идиота",
-            "original": "3 Idiots",
-            "year": 2009
-          },
-          {
-            "provider": "tmdb",
-            "id": 201485,
-            "title": "American Idiots",
-            "original": "American Idiots",
-            "year": 2013
-          },
-          {
-            "provider": "tmdb",
-            "id": 116090,
-            "title": "Idiots Deluxe",
-            "original": "Idiots Deluxe",
-            "year": 1945
-          },
-          {
-            "provider": "tmdb",
-            "id": 101168,
-            "title": "Idiots",
-            "original": "Idiots",
-            "year": 2011
-          }
-        ],
-        "issues": [
-          {
-            "provider": "kinopoisk",
-            "code": "provider_http_402"
-          }
-        ]
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       },
       "premieres": [
         {
@@ -5375,7 +5284,7 @@
         "identity": "женаипес:",
         "url": "https://www.themoviedb.org/movie/1290000",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     },
     {
@@ -5399,11 +5308,6 @@
           "date": "2026-11-13",
           "type": 3,
           "region": "US"
-        },
-        {
-          "date": "2026-12-29",
-          "type": 4,
-          "region": "US"
         }
       ],
       "release_sync": {
@@ -5412,7 +5316,7 @@
         "identity": "ebenezer:2026",
         "url": "https://www.themoviedb.org/movie/1567605",
         "schema": 2,
-        "checkedAt": "2026-12-05T21:16:11.673Z"
+        "checkedAt": "2026-12-07T00:59:51.092Z"
       }
     }
   ]
