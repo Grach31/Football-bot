@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-09T05:03:09.496Z",
-  "attemptedAt": "2026-12-09T05:03:07.952Z",
+  "checkedAt": "2026-12-10T07:59:39.290Z",
+  "attemptedAt": "2026-12-10T07:59:37.342Z",
   "status": "ready",
-  "requests": 22,
+  "requests": 21,
   "pool": 1000,
   "recommendations": 16
 }
