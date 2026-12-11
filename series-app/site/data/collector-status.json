@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T07:59:23.667Z",
+  "checkedAt": "2026-12-11T01:15:22.792Z",
   "status": "ready",
   "series": {
     "checked": 68,
@@ -11,9 +11,9 @@
     "errors": {}
   },
   "movies": {
-    "checked": 0,
-    "updated": 0,
-    "unresolved": 0,
+    "checked": 142,
+    "updated": 120,
+    "unresolved": 22,
     "failed": 0,
     "locked": 0,
     "degraded": 0,
