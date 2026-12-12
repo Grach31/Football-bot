@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "series": [
     {
       "id": "polyarnyy-season-6-2026",
@@ -89,7 +89,7 @@
         "identity": "полярный:",
         "url": "https://www.themoviedb.org/tv/94947",
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       },
       "archive_release_key": "",
       "viewing_shared": true
@@ -150,7 +150,7 @@
         "identity": "тяжелыйлюкс:",
         "url": "https://www.themoviedb.org/tv/337738",
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       },
       "archive_release_key": "",
       "viewing_shared": true
@@ -203,7 +203,7 @@
       "note": "Мистический экшен по романам Вадима Панова. Премьера 23 ноября 2026 на ТНТ и Кинопоиске. 8 серий, по одной с понедельника по четверг; график: https://matchtv.ru/cinema/matchtvnews_NI2383375_TNT_i_Kinopoisk_predstavili_finalnyj_trejler_i_novyje_postery_seriala_Tajnyj_gorod",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-11T16:43:50.905Z",
+        "checkedAt": "2026-12-12T08:27:45.013Z",
         "schema": 2,
         "candidates": [
           {
@@ -367,7 +367,7 @@
         "provider": "kinopoisk",
         "id": 8545317,
         "url": "https://www.kinopoisk.ru/series/8545317/",
-        "checkedAt": "2026-12-11T16:43:50.905Z",
+        "checkedAt": "2026-12-12T08:27:45.013Z",
         "schema": 2,
         "status": "unresolved",
         "candidates": [
@@ -472,7 +472,7 @@
         "identity": "корольталсы:",
         "url": "https://www.themoviedb.org/tv/153312",
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       },
       "watching": true,
       "archive_release_key": "",
@@ -538,7 +538,7 @@
         "identity": "гангстерленд:",
         "url": "https://www.themoviedb.org/tv/247718",
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       },
       "watching": false,
       "archive_release_key": "series:2:10:2026-11-20:10",
@@ -605,7 +605,7 @@
       "seen_ep_season": 1,
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-11T16:43:50.905Z",
+        "checkedAt": "2026-12-12T08:27:45.013Z",
         "schema": 2,
         "candidates": [],
         "issues": []
@@ -667,7 +667,7 @@
         "identity": "отряд731:",
         "url": "https://www.themoviedb.org/tv/337067",
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       },
       "watching": false,
       "archive_release_key": "series:1:8:2026-10-29:8",
@@ -724,7 +724,7 @@
         "identity": "гаррипоттер:",
         "url": "https://www.themoviedb.org/tv/224377",
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       },
       "approx": true
     },
@@ -743,7 +743,7 @@
         "url": "https://www.themoviedb.org/tv/224372",
         "managedSeason": 2,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       },
       "episodes": [
         {
@@ -789,7 +789,7 @@
         "url": "https://www.themoviedb.org/tv/100088",
         "managedSeason": 3,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -797,7 +797,7 @@
       "title": "Фоллаут",
       "service": "Prime Video",
       "season": 3,
-      "status": "waiting",
+      "status": "airing",
       "when": "2027",
       "note": "Съёмки 3 сезона начались летом 2026. Даты нет.",
       "release_sync": {
@@ -807,8 +807,16 @@
         "url": "https://www.themoviedb.org/tv/106379",
         "managedSeason": 3,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
-      }
+        "checkedAt": "2026-12-12T08:27:45.013Z"
+      },
+      "episodes": [
+        {
+          "n": 1,
+          "date": "2027-06-21"
+        }
+      ],
+      "total": 1,
+      "date": "2027-06-21"
     },
     {
       "id": "uensdey",
@@ -820,7 +828,7 @@
       "note": "Съёмки завершены. Netflix убрал сериал из планов на 2026, ориентир: весна или лето 2027.",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-11T16:43:50.905Z",
+        "checkedAt": "2026-12-12T08:27:45.013Z",
         "schema": 2,
         "candidates": [],
         "issues": []
@@ -877,7 +885,7 @@
         "url": "https://www.themoviedb.org/tv/250211",
         "managedSeason": 2,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -895,7 +903,7 @@
         "url": "https://www.themoviedb.org/tv/94997",
         "managedSeason": 4,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -913,7 +921,7 @@
         "identity": "молодойшерлок:",
         "url": "https://www.kinopoisk.ru/series/5591410/",
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -931,7 +939,7 @@
         "identity": "фишер:",
         "url": "https://www.themoviedb.org/tv/220018",
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -943,7 +951,7 @@
       "mine": "want",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-11T16:43:50.905Z",
+        "checkedAt": "2026-12-12T08:27:45.013Z",
         "schema": 2,
         "candidates": [],
         "issues": []
@@ -962,7 +970,7 @@
         "identity": "кредоубийцы:",
         "url": "https://www.themoviedb.org/tv/209962",
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -973,7 +981,7 @@
       "note": "Режиссёр Жора Крыжовников объявил запуск 2 сезона (постер «Кровавая двойка»), даты выхода и площадки пока нет (Кино Mail).",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-11T16:43:50.905Z",
+        "checkedAt": "2026-12-12T08:27:45.013Z",
         "schema": 2,
         "candidates": [],
         "issues": []
@@ -1028,7 +1036,7 @@
         "id": 5106448,
         "url": "https://www.kinopoisk.ru/series/5106448/",
         "managedSeason": 1,
-        "checkedAt": "2026-12-11T16:43:50.905Z",
+        "checkedAt": "2026-12-12T08:27:45.013Z",
         "schema": 2,
         "status": "unresolved",
         "candidates": [
@@ -1145,7 +1153,7 @@
         "identity": "ворвзагоне:",
         "url": "https://www.themoviedb.org/tv/337506",
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -1205,7 +1213,7 @@
         "identity": "тедлассо:",
         "url": "https://www.themoviedb.org/tv/97546",
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -1263,7 +1271,7 @@
         "identity": "джентльмены:",
         "url": "https://www.themoviedb.org/tv/236235",
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -1323,7 +1331,7 @@
         "identity": "извне:",
         "url": "https://www.themoviedb.org/tv/124364",
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -1337,7 +1345,7 @@
       "poster": "custom/segun.jpg",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-11T16:43:50.905Z",
+        "checkedAt": "2026-12-12T08:27:45.013Z",
         "schema": 2,
         "candidates": [
           {
@@ -1416,7 +1424,7 @@
         "identity": "капитантуман:",
         "url": "https://www.themoviedb.org/tv/318156",
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -1479,7 +1487,7 @@
         "identity": "нейромант:",
         "url": "https://www.themoviedb.org/tv/215528",
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -1570,7 +1578,7 @@
         "identity": "гуляйшальная:",
         "url": "https://www.themoviedb.org/tv/316947",
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -1624,7 +1632,7 @@
         "identity": "полураспад:",
         "url": "https://www.themoviedb.org/tv/301191",
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -1680,7 +1688,7 @@
         "identity": "айда:",
         "url": "https://www.themoviedb.org/tv/318560",
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       },
       "watching": true,
       "archive_release_key": "",
@@ -1738,7 +1746,7 @@
         "url": "https://www.themoviedb.org/tv/312753",
         "managedSeason": 1,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -1799,7 +1807,7 @@
         "url": "https://www.themoviedb.org/tv/198102",
         "managedSeason": 2,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -1861,7 +1869,7 @@
         "url": "https://www.themoviedb.org/tv/65953",
         "managedSeason": 5,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -1925,7 +1933,7 @@
         "url": "https://www.themoviedb.org/tv/62699",
         "managedSeason": 1,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -1980,7 +1988,7 @@
         "url": "https://www.themoviedb.org/tv/60574",
         "managedSeason": 6,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -2050,7 +2058,7 @@
         "url": "https://www.themoviedb.org/tv/60622",
         "managedSeason": 5,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -2111,7 +2119,7 @@
         "id": 581937,
         "url": "https://www.kinopoisk.ru/series/581937/",
         "managedSeason": 6,
-        "checkedAt": "2026-12-11T16:43:50.905Z",
+        "checkedAt": "2026-12-12T08:27:45.013Z",
         "schema": 2,
         "status": "unresolved",
         "candidates": [
@@ -2221,7 +2229,7 @@
         "url": "https://www.themoviedb.org/tv/31295",
         "managedSeason": 5,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -2292,7 +2300,7 @@
         "url": "https://www.themoviedb.org/tv/63333",
         "managedSeason": 5,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -2334,7 +2342,7 @@
         "url": "https://www.themoviedb.org/tv/19885",
         "managedSeason": 4,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -2417,7 +2425,7 @@
         "url": "https://www.themoviedb.org/tv/62560",
         "managedSeason": 4,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -2472,7 +2480,7 @@
         "url": "https://www.themoviedb.org/tv/1399",
         "managedSeason": 8,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -2581,7 +2589,7 @@
         "id": 44217,
         "url": "https://www.themoviedb.org/tv/44217",
         "managedSeason": 6,
-        "checkedAt": "2026-12-11T16:43:50.905Z",
+        "checkedAt": "2026-12-12T08:27:45.013Z",
         "schema": 2,
         "status": "unresolved",
         "candidates": [
@@ -2670,7 +2678,7 @@
       "added": "2026-10-23",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-11T16:43:50.905Z",
+        "checkedAt": "2026-12-12T08:27:45.013Z",
         "schema": 2,
         "candidates": [
           {
@@ -2794,7 +2802,7 @@
         "url": "https://www.kinopoisk.ru/series/820540/",
         "managedSeason": 5,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -2841,7 +2849,7 @@
         "url": "https://www.themoviedb.org/tv/114471",
         "managedSeason": 1,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -2896,7 +2904,7 @@
         "identity": "visionquest:",
         "url": "https://www.themoviedb.org/tv/213375",
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -2968,7 +2976,7 @@
         "provider": "kinopoisk",
         "id": 523279,
         "url": "https://www.kinopoisk.ru/series/523279/",
-        "checkedAt": "2026-12-11T16:43:50.905Z",
+        "checkedAt": "2026-12-12T08:27:45.013Z",
         "schema": 2,
         "status": "unresolved",
         "candidates": [
@@ -3018,7 +3026,7 @@
       "note": "Точная дата не названа, премьера запланирована до конца 2026 (Click-or-Die).",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-11T16:43:50.905Z",
+        "checkedAt": "2026-12-12T08:27:45.013Z",
         "schema": 2,
         "candidates": [
           {
@@ -3070,7 +3078,7 @@
       "added": "2026-10-23",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-11T16:43:50.905Z",
+        "checkedAt": "2026-12-12T08:27:45.013Z",
         "schema": 2,
         "candidates": [
           {
@@ -3199,7 +3207,7 @@
         "url": "https://www.themoviedb.org/tv/154404",
         "managedSeason": 4,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -3258,7 +3266,7 @@
         "url": "https://www.themoviedb.org/tv/46648",
         "managedSeason": 4,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -3311,7 +3319,7 @@
         "url": "https://www.themoviedb.org/tv/93405",
         "managedSeason": 3,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -3324,7 +3332,7 @@
       "added": "2026-10-26",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-11T16:43:50.905Z",
+        "checkedAt": "2026-12-12T08:27:45.013Z",
         "schema": 2,
         "candidates": [
           {
@@ -3448,7 +3456,7 @@
         "identity": "friscoking:",
         "url": "https://www.themoviedb.org/tv/296244",
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -3461,7 +3469,7 @@
       "added": "2026-10-28",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-11T16:43:50.905Z",
+        "checkedAt": "2026-12-12T08:27:45.013Z",
         "schema": 2,
         "candidates": [
           {
@@ -3584,7 +3592,7 @@
         "url": "https://www.themoviedb.org/tv/222766",
         "managedSeason": 1,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       },
       "next_season": {
         "n": 2,
@@ -3637,7 +3645,7 @@
         "url": "https://www.themoviedb.org/tv/293550",
         "managedSeason": 1,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -3653,7 +3661,7 @@
       "note": "Корейский мистический хоррор-мини-сериал, 8 серий. Все серии вышли на Netflix 30 октября 2026 (Лайфхакер, Metaratings).",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-11T16:43:50.905Z",
+        "checkedAt": "2026-12-12T08:27:45.013Z",
         "schema": 2,
         "candidates": [
           {
@@ -3718,7 +3726,7 @@
         "url": "https://www.themoviedb.org/tv/288133",
         "managedSeason": 1,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -3787,7 +3795,7 @@
         "url": "https://www.themoviedb.org/tv/63351",
         "managedSeason": 3,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -3852,7 +3860,7 @@
         "url": "https://www.themoviedb.org/tv/67744",
         "managedSeason": 2,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -3907,7 +3915,7 @@
         "identity": "очарованные:",
         "url": "https://www.themoviedb.org/tv/318558",
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       },
       "watching": false,
       "archive_release_key": "",
@@ -3962,7 +3970,7 @@
       "note": "Российский криминальный триллер с Елизаветой Боярской. Премьера на KION 1 декабря 2025; 8 эпизодов, финал 19 декабря 2025. Источник: https://kion.ru/serial/tonnel",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-11T16:43:50.905Z",
+        "checkedAt": "2026-12-12T08:27:45.013Z",
         "schema": 2,
         "candidates": [
           {
@@ -4072,7 +4080,7 @@
         "identity": "малахит:",
         "url": "https://www.themoviedb.org/tv/317872",
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     },
     {
@@ -4168,7 +4176,7 @@
           }
         ],
         "issues": [],
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       },
       "archive_release_key": "",
       "viewing_shared": true
@@ -4231,7 +4239,7 @@
         "url": "https://www.themoviedb.org/tv/279382",
         "managedSeason": 1,
         "schema": 2,
-        "checkedAt": "2026-12-11T16:43:50.905Z"
+        "checkedAt": "2026-12-12T08:27:45.013Z"
       }
     }
   ]
