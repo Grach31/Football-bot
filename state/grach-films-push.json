@@ -122,6 +122,10 @@
     "series-stavka-na-lyubov-2026-12-11-19:00:device:cbe1d0284acbd94f3f150d25": "2026-12-11T16:47:23.100Z",
     "series-stavka-na-lyubov-2026-12-11-19:00:device:bc58d043db8d6aaf226c4801": "2026-12-11T16:47:23.138Z",
     "sub-start-mwcm3x9d-2026-12-12-1:device:cbe1d0284acbd94f3f150d25": "2026-12-11T16:47:23.176Z",
-    "sub-start-mwcm3x9d-2026-12-12-1:device:bc58d043db8d6aaf226c4801": "2026-12-11T16:47:23.214Z"
+    "sub-start-mwcm3x9d-2026-12-12-1:device:bc58d043db8d6aaf226c4801": "2026-12-11T16:47:23.214Z",
+    "series-ocharovannye-2026-2026-12-12-10:00:device:cbe1d0284acbd94f3f150d25": "2026-12-12T08:31:28.944Z",
+    "series-ocharovannye-2026-2026-12-12-10:00:device:bc58d043db8d6aaf226c4801": "2026-12-12T08:31:29.001Z",
+    "sub-start-mwcm3x9d-2026-12-12-0:device:cbe1d0284acbd94f3f150d25": "2026-12-12T08:31:29.057Z",
+    "sub-start-mwcm3x9d-2026-12-12-0:device:bc58d043db8d6aaf226c4801": "2026-12-12T08:31:29.113Z"
   }
 }
