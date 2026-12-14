@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "updated": "2026-12-14T04:36:41.129Z",
+  "updated": "2026-12-14T21:37:03.619Z",
   "items": [
+    {
+      "id": "sub-kinopoisk-mviok140-2026-12-17-3",
+      "category": "subscriptions",
+      "title": "Кинопоиск: списание через 3 дня",
+      "body": "4 490 ₽. Если сервис не нужен, отмените подписку",
+      "route": "#/settings/cinema/subs",
+      "at": "2026-12-14T23:59:00+03:00"
+    },
     {
       "id": "series-ocharovannye-2026-2026-12-12-10:00",
       "category": "episodes",
