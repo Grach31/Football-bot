@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "updated": "2026-12-17T05:43:56.966Z",
+  "updated": "2026-12-17T11:56:41.505Z",
   "items": [
+    {
+      "id": "sub-kinopoisk-mviok140-2026-12-17-0",
+      "category": "subscriptions",
+      "title": "Кинопоиск: списание сегодня",
+      "body": "4 490 ₽. Если сервис не нужен, отмените подписку",
+      "route": "#/settings/cinema/subs",
+      "at": "2026-12-17T14:56:00+03:00"
+    },
     {
       "id": "sub-kinopoisk-mviok140-2026-12-17-1",
       "category": "subscriptions",
