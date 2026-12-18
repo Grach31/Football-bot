@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
     {
       "id": "13-dney-13-nochey-2025",
@@ -31,7 +31,7 @@
         "identity": "13jours13nuits:2025",
         "url": "https://www.themoviedb.org/movie/1254135",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       },
       "archive_release_key": "",
       "viewing_shared": true
@@ -46,7 +46,7 @@
       "note": "Фильм Кристофера Нолана. Цифровой релиз и Blu-ray за рубежом 17 ноября 2026 (по данным Variety). Дата на российских сервисах не объявлена.",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "schema": 2,
         "candidates": [
           {
@@ -72,17 +72,17 @@
           },
           {
             "provider": "tmdb",
-            "id": 553157,
-            "title": "Одиссея Петра",
-            "original": "Одиссея Петра",
-            "year": 2018
-          },
-          {
-            "provider": "tmdb",
             "id": 332794,
             "title": "Одиссея",
             "original": "L'Odyssée",
             "year": 2016
+          },
+          {
+            "provider": "tmdb",
+            "id": 553157,
+            "title": "Одиссея Петра",
+            "original": "Одиссея Петра",
+            "year": 2018
           }
         ],
         "issues": [
@@ -102,7 +102,7 @@
       "note": "Премьера на Твоё. С Марком Уолбергом и Яхьей Абдул-Матином II.",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "schema": 2,
         "candidates": [
           {
@@ -158,7 +158,7 @@
       "note": "Дату и точное название фильма нужно уточнить: под этим названием несколько проектов.",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "schema": 2,
         "candidates": [
           {
@@ -218,6 +218,11 @@
           "date": "2026-11-25",
           "type": 3,
           "region": "US"
+        },
+        {
+          "date": "2026-12-29",
+          "type": 4,
+          "region": "US"
         }
       ],
       "release_sync": {
@@ -226,7 +231,7 @@
         "identity": "знакомствосфакераминоваяглава:",
         "url": "https://www.themoviedb.org/movie/1400336",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -239,7 +244,7 @@
       "note": "Фильм Дэвида Литча (Amazon MGM Studios), мировая премьера 4 сентября 2026. Появление на российских сервисах уточню.",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "schema": 2,
         "candidates": [
           {
@@ -278,7 +283,7 @@
       "note": "Фильм Marvel, мировая премьера в кино 18 декабря 2026. В России дата пока не объявлена.",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "schema": 2,
         "candidates": [
           {
@@ -307,13 +312,13 @@
       "note": "Заключительная часть трилогии Дени Вильнёва, мировая премьера в кино 18 декабря 2026. В России дата пока не объявлена.",
       "premieres": [
         {
-          "date": "2026-12-02",
-          "type": 1,
+          "date": "2026-12-18",
+          "type": 3,
           "region": "US"
         },
         {
-          "date": "2026-12-18",
-          "type": 3,
+          "date": "2026-12-02",
+          "type": 1,
           "region": "US"
         }
       ],
@@ -323,7 +328,7 @@
         "identity": "дюначастьтретья:",
         "url": "https://www.themoviedb.org/movie/1170608",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -347,7 +352,7 @@
         "identity": "голодныеигрырассветжатвы:",
         "url": "https://www.themoviedb.org/movie/1300968",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -370,7 +375,7 @@
         "identity": "черныйшелк:",
         "url": "https://www.themoviedb.org/movie/1550039",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -401,7 +406,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -413,7 +418,7 @@
       "added": "2026-10-23",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "schema": 2,
         "candidates": [
           {
@@ -469,7 +474,7 @@
       "added": "2026-10-23",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "schema": 2,
         "candidates": [
           {
@@ -539,7 +544,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -557,7 +562,7 @@
         "managedDate": true,
         "region": "США",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "status": "unresolved",
         "candidates": [
           {
@@ -635,7 +640,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -661,7 +666,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -685,7 +690,7 @@
         "url": "https://www.themoviedb.org/movie/308266",
         "managedDate": true,
         "region": "RU",
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "schema": 2,
         "status": "unresolved",
         "candidates": [
@@ -766,7 +771,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -784,7 +789,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       },
       "premieres": [
         {
@@ -818,7 +823,7 @@
         "managedDate": true,
         "region": "Франция",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "status": "unresolved",
         "candidates": [
           {
@@ -866,7 +871,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       },
       "premieres": [
         {
@@ -900,7 +905,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -918,7 +923,7 @@
         "managedDate": true,
         "region": "Австралия",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "status": "unresolved",
         "candidates": [
           {
@@ -1014,7 +1019,7 @@
         "url": "https://www.themoviedb.org/movie/1724",
         "managedDate": true,
         "region": "US",
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "schema": 2,
         "status": "unresolved",
         "candidates": [
@@ -1085,7 +1090,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -1103,7 +1108,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       },
       "premieres": [
         {
@@ -1128,12 +1133,12 @@
           "region": "RU"
         },
         {
-          "date": "2011-12-15",
+          "date": "2011-12-08",
           "type": 5,
           "region": "RU"
         },
         {
-          "date": "2011-12-08",
+          "date": "2011-12-15",
           "type": 5,
           "region": "RU"
         }
@@ -1147,7 +1152,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -1165,7 +1170,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       },
       "premieres": [
         {
@@ -1204,7 +1209,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -1230,7 +1235,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -1256,7 +1261,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -1282,7 +1287,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -1308,7 +1313,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -1334,7 +1339,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -1365,7 +1370,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -1383,7 +1388,7 @@
         "managedDate": true,
         "region": "Гонконг",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "status": "unresolved",
         "candidates": [
           {
@@ -1453,7 +1458,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       },
       "premieres": [
         {
@@ -1487,7 +1492,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -1513,7 +1518,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -1531,7 +1536,7 @@
         "managedDate": true,
         "region": "США",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "status": "unresolved",
         "candidates": [
           {
@@ -1614,7 +1619,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -1640,7 +1645,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -1666,7 +1671,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -1678,13 +1683,13 @@
       "added": "2026-10-23",
       "premieres": [
         {
-          "date": "2019-04-23",
-          "type": 1,
+          "date": "2019-04-29",
+          "type": 3,
           "region": "RU"
         },
         {
-          "date": "2019-04-29",
-          "type": 3,
+          "date": "2019-04-23",
+          "type": 1,
           "region": "RU"
         },
         {
@@ -1702,7 +1707,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -1733,7 +1738,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -1759,7 +1764,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -1785,7 +1790,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -1797,13 +1802,13 @@
       "added": "2026-10-23",
       "premieres": [
         {
-          "date": "2022-06-23",
-          "type": 1,
+          "date": "2022-07-07",
+          "type": 3,
           "region": "US"
         },
         {
-          "date": "2022-07-07",
-          "type": 3,
+          "date": "2022-06-23",
+          "type": 1,
           "region": "US"
         },
         {
@@ -1826,7 +1831,7 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -1838,13 +1843,13 @@
       "added": "2026-10-23",
       "premieres": [
         {
-          "date": "2022-10-26",
-          "type": 1,
+          "date": "2022-11-11",
+          "type": 3,
           "region": "US"
         },
         {
-          "date": "2022-11-11",
-          "type": 3,
+          "date": "2022-10-26",
+          "type": 1,
           "region": "US"
         },
         {
@@ -1867,7 +1872,7 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -1885,22 +1890,17 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       },
       "premieres": [
-        {
-          "date": "2023-04-27",
-          "type": 1,
-          "region": "US"
-        },
         {
           "date": "2023-05-05",
           "type": 3,
           "region": "US"
         },
         {
-          "date": "2023-08-02",
-          "type": 4,
+          "date": "2023-04-27",
+          "type": 1,
           "region": "US"
         },
         {
@@ -1914,12 +1914,17 @@
           "region": "US"
         },
         {
+          "date": "2023-08-02",
+          "type": 4,
+          "region": "US"
+        },
+        {
           "date": "2025-09-28",
           "type": 6,
           "region": "US"
         }
       ],
-      "date": "2023-08-02"
+      "date": "2023-07-07"
     },
     {
       "id": "mcu-the-fantastic-four-first-steps",
@@ -1944,7 +1949,7 @@
         "managedDate": true,
         "region": "Испания",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "status": "unresolved",
         "candidates": [
           {
@@ -1979,13 +1984,13 @@
       "added": "2026-10-23",
       "premieres": [
         {
-          "date": "2022-05-02",
-          "type": 1,
+          "date": "2022-05-06",
+          "type": 3,
           "region": "US"
         },
         {
-          "date": "2022-05-06",
-          "type": 3,
+          "date": "2022-05-02",
+          "type": 1,
           "region": "US"
         },
         {
@@ -2008,7 +2013,7 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -2020,18 +2025,13 @@
       "added": "2026-10-23",
       "premieres": [
         {
-          "date": "2023-02-06",
-          "type": 1,
-          "region": "US"
-        },
-        {
           "date": "2023-02-17",
           "type": 3,
           "region": "US"
         },
         {
-          "date": "2023-05-17",
-          "type": 4,
+          "date": "2023-02-06",
+          "type": 1,
           "region": "US"
         },
         {
@@ -2043,9 +2043,14 @@
           "date": "2023-05-16",
           "type": 5,
           "region": "US"
+        },
+        {
+          "date": "2023-05-17",
+          "type": 4,
+          "region": "US"
         }
       ],
-      "date": "2023-05-17",
+      "date": "2023-04-18",
       "release_sync": {
         "provider": "tmdb",
         "id": 640146,
@@ -2054,7 +2059,7 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -2066,13 +2071,13 @@
       "added": "2026-10-23",
       "premieres": [
         {
-          "date": "2024-07-22",
-          "type": 1,
+          "date": "2024-07-26",
+          "type": 3,
           "region": "US"
         },
         {
-          "date": "2024-07-26",
-          "type": 3,
+          "date": "2024-07-22",
+          "type": 1,
           "region": "US"
         },
         {
@@ -2081,13 +2086,13 @@
           "region": "US"
         },
         {
-          "date": "2024-11-12",
-          "type": 4,
+          "date": "2024-10-22",
+          "type": 5,
           "region": "US"
         },
         {
-          "date": "2024-10-22",
-          "type": 5,
+          "date": "2024-11-12",
+          "type": 4,
           "region": "US"
         },
         {
@@ -2105,7 +2110,7 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -2123,17 +2128,17 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       },
       "premieres": [
         {
-          "date": "2025-02-11",
-          "type": 1,
+          "date": "2025-02-14",
+          "type": 3,
           "region": "US"
         },
         {
-          "date": "2025-02-14",
-          "type": 3,
+          "date": "2025-02-11",
+          "type": 1,
           "region": "US"
         },
         {
@@ -2142,13 +2147,13 @@
           "region": "US"
         },
         {
-          "date": "2025-05-28",
-          "type": 4,
+          "date": "2025-05-13",
+          "type": 5,
           "region": "US"
         },
         {
-          "date": "2025-05-13",
-          "type": 5,
+          "date": "2025-05-28",
+          "type": 4,
           "region": "US"
         }
       ],
@@ -2164,6 +2169,11 @@
       "date": "2026-07-31",
       "premieres": [
         {
+          "date": "2026-07-31",
+          "type": 3,
+          "region": "US"
+        },
+        {
           "date": "2026-07-27",
           "type": 1,
           "region": "US"
@@ -2174,13 +2184,8 @@
           "region": "US"
         },
         {
-          "date": "2026-12-04",
-          "type": 2,
-          "region": "US"
-        },
-        {
-          "date": "2026-07-31",
-          "type": 3,
+          "date": "2026-12-15",
+          "type": 5,
           "region": "US"
         },
         {
@@ -2189,13 +2194,13 @@
           "region": "US"
         },
         {
-          "date": "2026-12-29",
-          "type": 4,
+          "date": "2026-12-04",
+          "type": 2,
           "region": "US"
         },
         {
-          "date": "2026-12-15",
-          "type": 5,
+          "date": "2026-12-29",
+          "type": 4,
           "region": "US"
         }
       ],
@@ -2205,7 +2210,7 @@
         "identity": "spidermanbrandnewday:",
         "url": "https://www.themoviedb.org/movie/969681",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -2231,7 +2236,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -2243,7 +2248,7 @@
       "added": "2026-10-23",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "schema": 2,
         "candidates": [
           {
@@ -2321,7 +2326,7 @@
         "url": "https://www.themoviedb.org/movie/106646",
         "managedDate": true,
         "region": "RU",
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "schema": 2,
         "status": "unresolved",
         "candidates": [
@@ -2390,7 +2395,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -2408,7 +2413,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       },
       "premieres": [
         {
@@ -2434,7 +2439,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       },
       "premieres": [
         {
@@ -2493,7 +2498,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -2505,7 +2510,7 @@
       "added": "2026-10-23",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "schema": 2,
         "candidates": [
           {
@@ -2562,7 +2567,7 @@
       "note": "Фильм Гая Ричи 2026 (In the Grey).",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "schema": 2,
         "candidates": [
           {
@@ -2624,7 +2629,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       },
       "premieres": [
         {
@@ -2658,7 +2663,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -2676,7 +2681,7 @@
         "managedDate": true,
         "region": "WORLD",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       },
       "premieres": [],
       "date": "2023-12-01"
@@ -2696,7 +2701,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       },
       "premieres": [
         {
@@ -2735,7 +2740,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -2761,7 +2766,7 @@
         "managedDate": true,
         "region": "Великобритания",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "status": "unresolved",
         "candidates": [
           {
@@ -2823,7 +2828,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       },
       "premieres": [
         {
@@ -2867,7 +2872,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -2885,7 +2890,7 @@
         "managedDate": true,
         "region": "Великобритания",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "status": "unresolved",
         "candidates": [
           {
@@ -2963,7 +2968,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -2975,13 +2980,13 @@
       "added": "2026-10-23",
       "premieres": [
         {
-          "date": "2016-01-01",
-          "type": 2,
+          "date": "2016-01-14",
+          "type": 3,
           "region": "RU"
         },
         {
-          "date": "2016-01-14",
-          "type": 3,
+          "date": "2016-01-01",
+          "type": 2,
           "region": "RU"
         }
       ],
@@ -2994,7 +2999,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -3012,7 +3017,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       },
       "premieres": [
         {
@@ -3066,7 +3071,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -3097,7 +3102,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -3123,7 +3128,7 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -3154,7 +3159,7 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -3185,7 +3190,7 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -3203,7 +3208,7 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       },
       "premieres": [
         {
@@ -3247,7 +3252,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -3258,11 +3263,6 @@
       "poster_query": "The Lord of the Rings: The Fellowship of the Ring",
       "added": "2026-10-23",
       "premieres": [
-        {
-          "date": "2021-04-15",
-          "type": 2,
-          "region": "RU"
-        },
         {
           "date": "2002-02-07",
           "type": 3,
@@ -3277,6 +3277,11 @@
           "date": "2010-04-06",
           "type": 5,
           "region": "RU"
+        },
+        {
+          "date": "2021-04-15",
+          "type": 2,
+          "region": "RU"
         }
       ],
       "date": "2002-02-07",
@@ -3288,7 +3293,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -3299,11 +3304,6 @@
       "poster_query": "The Lord of the Rings: The Two Towers",
       "added": "2026-10-23",
       "premieres": [
-        {
-          "date": "2021-04-22",
-          "type": 2,
-          "region": "RU"
-        },
         {
           "date": "2003-01-22",
           "type": 3,
@@ -3318,6 +3318,11 @@
           "date": "2010-04-06",
           "type": 5,
           "region": "RU"
+        },
+        {
+          "date": "2021-04-22",
+          "type": 2,
+          "region": "RU"
         }
       ],
       "date": "2003-01-22",
@@ -3329,7 +3334,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -3341,13 +3346,13 @@
       "added": "2026-10-23",
       "premieres": [
         {
-          "date": "2021-04-29",
-          "type": 2,
+          "date": "2004-01-22",
+          "type": 3,
           "region": "RU"
         },
         {
-          "date": "2004-01-22",
-          "type": 3,
+          "date": "2021-04-29",
+          "type": 2,
           "region": "RU"
         },
         {
@@ -3370,7 +3375,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -3396,7 +3401,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -3422,7 +3427,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -3448,7 +3453,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -3477,7 +3482,7 @@
         "url": "https://www.themoviedb.org/movie/77338",
         "managedDate": true,
         "region": "RU",
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "schema": 2,
         "status": "unresolved",
         "candidates": [
@@ -3534,7 +3539,7 @@
         "managedDate": true,
         "region": "Италия",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "status": "unresolved",
         "candidates": [
           {
@@ -3596,7 +3601,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       },
       "premieres": [
         {
@@ -3626,12 +3631,12 @@
           "region": "RU"
         },
         {
-          "date": "2008-12-23",
+          "date": "2002-08-28",
           "type": 5,
           "region": "RU"
         },
         {
-          "date": "2002-08-28",
+          "date": "2008-12-23",
           "type": 5,
           "region": "RU"
         }
@@ -3645,7 +3650,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -3681,7 +3686,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -3707,7 +3712,7 @@
         "managedDate": true,
         "region": "США",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "status": "unresolved",
         "candidates": [
           {
@@ -3766,7 +3771,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -3802,7 +3807,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -3833,7 +3838,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -3851,7 +3856,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       },
       "premieres": [
         {
@@ -3887,7 +3892,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       },
       "premieres": [
         {
@@ -3936,7 +3941,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -3972,7 +3977,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -4008,7 +4013,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -4039,7 +4044,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -4051,13 +4056,13 @@
       "added": "2026-10-23",
       "premieres": [
         {
-          "date": "2017-05-25",
-          "type": 3,
+          "date": "2017-09-15",
+          "type": 4,
           "region": "RU"
         },
         {
-          "date": "2017-09-15",
-          "type": 4,
+          "date": "2017-05-25",
+          "type": 3,
           "region": "RU"
         }
       ],
@@ -4070,7 +4075,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -4096,7 +4101,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -4122,7 +4127,7 @@
         "managedDate": true,
         "region": "Канада",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "status": "unresolved",
         "candidates": [
           {
@@ -4177,7 +4182,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       },
       "premieres": [
         {
@@ -4211,7 +4216,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -4237,7 +4242,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -4263,7 +4268,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -4289,7 +4294,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -4307,7 +4312,7 @@
         "managedDate": true,
         "region": "США",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "status": "unresolved",
         "candidates": [
           {
@@ -4377,7 +4382,7 @@
         "url": "https://www.themoviedb.org/movie/87428",
         "managedDate": true,
         "region": "RU",
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "schema": 2,
         "status": "unresolved",
         "candidates": [
@@ -4446,7 +4451,7 @@
         "identity": "рождениеимперии:",
         "url": "https://www.themoviedb.org/movie/999592",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       },
       "watching": true,
       "archive_release_key": "",
@@ -4462,7 +4467,7 @@
       "note": "Дата по Лайфхакеру; площадка не названа.",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "schema": 2,
         "candidates": [
           {
@@ -4497,7 +4502,7 @@
       "note": "Оценка Кинопоиска 7,7 (топ-250 фильмов).",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "schema": 2,
         "candidates": [
           {
@@ -4538,13 +4543,13 @@
       "added": "2026-10-23",
       "premieres": [
         {
-          "date": "2006-12-24",
-          "type": 1,
+          "date": "2007-01-18",
+          "type": 3,
           "region": "RU"
         },
         {
-          "date": "2007-01-18",
-          "type": 3,
+          "date": "2006-12-24",
+          "type": 1,
           "region": "RU"
         }
       ],
@@ -4557,7 +4562,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -4581,7 +4586,7 @@
         "identity": "бумажныйтигр:",
         "url": "https://www.themoviedb.org/movie/1381273",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -4592,22 +4597,22 @@
       "added": "2026-10-26",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "schema": 2,
         "candidates": [
-          {
-            "provider": "tmdb",
-            "id": 1170608,
-            "title": "Дюна: Часть третья",
-            "original": "Dune: Part Three",
-            "year": 2026
-          },
           {
             "provider": "tmdb",
             "id": 438631,
             "title": "Дюна",
             "original": "Dune",
             "year": 2021
+          },
+          {
+            "provider": "tmdb",
+            "id": 1170608,
+            "title": "Дюна: Часть третья",
+            "original": "Dune: Part Three",
+            "year": 2026
           },
           {
             "provider": "tmdb",
@@ -4661,7 +4666,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -4686,7 +4691,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -4697,7 +4702,7 @@
       "added": "2026-10-26",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "schema": 2,
         "candidates": [
           {
@@ -4760,17 +4765,17 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       },
       "premieres": [
         {
-          "date": "2026-10-05",
-          "type": 1,
+          "date": "2026-10-08",
+          "type": 4,
           "region": "US"
         },
         {
-          "date": "2026-10-08",
-          "type": 4,
+          "date": "2026-10-05",
+          "type": 1,
           "region": "US"
         }
       ],
@@ -4795,7 +4800,7 @@
         "managedDate": true,
         "region": "Нидерланды",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "status": "unresolved",
         "candidates": [
           {
@@ -4874,7 +4879,7 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -4899,7 +4904,7 @@
         "url": "https://www.themoviedb.org/movie/1621552",
         "managedDate": true,
         "region": "MX",
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "schema": 2,
         "status": "unresolved",
         "candidates": [
@@ -4934,7 +4939,7 @@
         "identity": "tuner:2025",
         "url": "https://www.kinopoisk.ru/film/7518867/",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "status": "unresolved",
         "candidates": [
           {
@@ -5010,7 +5015,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -5040,7 +5045,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -5065,7 +5070,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -5076,7 +5081,7 @@
       "added": "2026-10-28",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "schema": 2,
         "candidates": [
           {
@@ -5138,7 +5143,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -5151,13 +5156,13 @@
       "note": "Фильм Тима Бертона (1990).",
       "premieres": [
         {
-          "date": "1990-12-06",
-          "type": 1,
+          "date": "1990-12-07",
+          "type": 3,
           "region": "US"
         },
         {
-          "date": "1990-12-07",
-          "type": 3,
+          "date": "1990-12-06",
+          "type": 1,
           "region": "US"
         }
       ],
@@ -5170,7 +5175,7 @@
         "managedDate": true,
         "region": "US",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -5199,7 +5204,7 @@
         "identity": "навар:",
         "url": "https://www.themoviedb.org/movie/1446602",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       },
       "watching": true,
       "archive_release_key": "",
@@ -5227,7 +5232,7 @@
         "managedDate": true,
         "region": "RU",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -5238,7 +5243,7 @@
       "added": "2026-11-03",
       "release_sync": {
         "status": "unresolved",
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "schema": 2,
         "candidates": [
           {
@@ -5300,7 +5305,7 @@
         "identity": "idiots:2026",
         "url": "https://www.kinopoisk.ru/film/10465870/",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z",
+        "checkedAt": "2026-12-18T12:34:42.615Z",
         "status": "unresolved",
         "candidates": [
           {
@@ -5375,7 +5380,7 @@
         "identity": "женаипес:",
         "url": "https://www.themoviedb.org/movie/1290000",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     },
     {
@@ -5391,13 +5396,13 @@
       "note": "Ebenezer: A Christmas Carol — новая экранизация «Рождественской песни» Чарльза Диккенса. Джонни Депп в роли Эбенезера Скруджа, режиссёр Тай Уэст. Прокат: Нидерланды — 12 ноября 2026, США и Великобритания — 13 ноября 2026 (Paramount, BBFC, Rialto Film). Дата премьеры в России не подтверждена. Источник: https://www.paramount.com/movies/ebenezer",
       "premieres": [
         {
-          "date": "2026-11-01",
-          "type": 1,
+          "date": "2026-11-13",
+          "type": 3,
           "region": "US"
         },
         {
-          "date": "2026-11-13",
-          "type": 3,
+          "date": "2026-11-01",
+          "type": 1,
           "region": "US"
         }
       ],
@@ -5407,7 +5412,7 @@
         "identity": "ebenezer:2026",
         "url": "https://www.themoviedb.org/movie/1567605",
         "schema": 2,
-        "checkedAt": "2026-12-17T11:56:22.363Z"
+        "checkedAt": "2026-12-18T12:34:42.615Z"
       }
     }
   ]

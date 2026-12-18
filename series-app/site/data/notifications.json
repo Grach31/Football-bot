@@ -1,7 +1,63 @@
 {
   "version": 1,
-  "updated": "2026-12-18T06:03:11.680Z",
+  "updated": "2026-12-18T12:35:03.042Z",
   "items": [
+    {
+      "id": "series-tyazhelyy-lyuks-2026-2026-12-18-10:00",
+      "category": "episodes",
+      "title": "Тяжёлый люкс: вышла 6 серия",
+      "body": "Wink · Сезон 1 · сегодня, пятница",
+      "route": "#/module/cinema/s/tyazhelyy-lyuks-2026",
+      "at": "2026-12-18T15:35:00+03:00"
+    },
+    {
+      "id": "series-korol-talsy-2026-12-18-10:00",
+      "category": "episodes",
+      "title": "Король Талсы: вышла 10 серия (финал)",
+      "body": "Paramount+ · Сезон 4 · сегодня, пятница",
+      "route": "#/module/cinema/s/korol-talsy",
+      "at": "2026-12-18T15:35:00+03:00"
+    },
+    {
+      "id": "series-kak-priruchit-lisu-2026-12-18-10:00",
+      "category": "episodes",
+      "title": "Как приручить лису: вышла 6 серия",
+      "body": "Okko · Сезон 2 · сегодня, пятница",
+      "route": "#/module/cinema/s/kak-priruchit-lisu",
+      "at": "2026-12-18T15:35:00+03:00"
+    },
+    {
+      "id": "series-ayda-2026-12-18-10:00",
+      "category": "episodes",
+      "title": "Айда!: вышла 8 серия (финал)",
+      "body": "START · Сезон 1 · сегодня, пятница",
+      "route": "#/module/cinema/s/ayda",
+      "at": "2026-12-18T15:35:00+03:00"
+    },
+    {
+      "id": "series-frisco-king-2026-12-18-10:00",
+      "category": "episodes",
+      "title": "Король Фриско: вышли серии 1–2",
+      "body": "Paramount+ · Сезон 1 · сегодня, пятница",
+      "route": "#/module/cinema/s/frisco-king",
+      "at": "2026-12-18T15:35:00+03:00"
+    },
+    {
+      "id": "movie-mstiteli-sudnyy-den-2026-12-18",
+      "category": "movies",
+      "title": "Мстители: Судный день: выходит сегодня",
+      "body": "Фильм · Твоё",
+      "route": "#/module/cinema/m/mstiteli-sudnyy-den",
+      "at": "2026-12-18T15:35:00+03:00"
+    },
+    {
+      "id": "movie-dyuna-chast-tretya-2026-12-18",
+      "category": "movies",
+      "title": "Дюна: Часть третья: выходит сегодня",
+      "body": "Фильм · Твоё",
+      "route": "#/module/cinema/m/dyuna-chast-tretya",
+      "at": "2026-12-18T15:35:00+03:00"
+    },
     {
       "id": "sub-kinopoisk-mviok140-2026-12-17-0",
       "category": "subscriptions",
