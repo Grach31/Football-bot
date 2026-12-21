@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "updated": "2026-12-21T03:12:58.522Z",
+  "updated": "2026-12-21T10:31:46.599Z",
   "items": [
+    {
+      "id": "sub-kion-mvjlz59r-2026-12-22-1",
+      "category": "subscriptions",
+      "title": "KION: списание завтра",
+      "body": "399 ₽. Если сервис не нужен, отмените подписку",
+      "route": "#/settings/cinema/subs",
+      "at": "2026-12-21T13:31:00+03:00"
+    },
     {
       "id": "series-ocharovannye-2026-2026-12-19-10:00",
       "category": "episodes",
