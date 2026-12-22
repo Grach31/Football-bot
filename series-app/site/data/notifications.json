@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "updated": "2026-12-22T01:56:51.407Z",
+  "updated": "2026-12-22T08:24:29.583Z",
   "items": [
+    {
+      "id": "sub-kion-mvjlz59r-2026-12-22-0",
+      "category": "subscriptions",
+      "title": "KION: списание сегодня",
+      "body": "399 ₽. Если сервис не нужен, отмените подписку",
+      "route": "#/settings/cinema/subs",
+      "at": "2026-12-22T11:24:00+03:00"
+    },
     {
       "id": "sub-kion-mvjlz59r-2026-12-22-1",
       "category": "subscriptions",
