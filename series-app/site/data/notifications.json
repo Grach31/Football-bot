@@ -1,7 +1,39 @@
 {
   "version": 1,
-  "updated": "2026-12-25T00:33:54.805Z",
+  "updated": "2026-12-25T07:04:58.582Z",
   "items": [
+    {
+      "id": "series-tyazhelyy-lyuks-2026-2026-12-25-10:00",
+      "category": "episodes",
+      "title": "Тяжёлый люкс: вышла 7 серия",
+      "body": "Wink · Сезон 1 · сегодня, пятница",
+      "route": "#/module/cinema/s/tyazhelyy-lyuks-2026",
+      "at": "2026-12-25T10:04:00+03:00"
+    },
+    {
+      "id": "series-garri-potter-2026-12-25-10:00",
+      "category": "episodes",
+      "title": "Гарри Поттер: вышла 1 серия",
+      "body": "HBO · Сезон 1 · сегодня, пятница",
+      "route": "#/module/cinema/s/garri-potter",
+      "at": "2026-12-25T10:04:00+03:00"
+    },
+    {
+      "id": "series-kak-priruchit-lisu-2026-12-25-10:00",
+      "category": "episodes",
+      "title": "Как приручить лису: вышла 7 серия",
+      "body": "Okko · Сезон 2 · сегодня, пятница",
+      "route": "#/module/cinema/s/kak-priruchit-lisu",
+      "at": "2026-12-25T10:04:00+03:00"
+    },
+    {
+      "id": "series-frisco-king-2026-12-25-10:00",
+      "category": "episodes",
+      "title": "Король Фриско: вышла 3 серия",
+      "body": "Paramount+ · Сезон 1 · сегодня, пятница",
+      "route": "#/module/cinema/s/frisco-king",
+      "at": "2026-12-25T10:04:00+03:00"
+    },
     {
       "id": "sub-kion-mvjlz59r-2026-12-22-0",
       "category": "subscriptions",
