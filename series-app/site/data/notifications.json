@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "updated": "2026-12-26T04:04:18.508Z",
+  "updated": "2026-12-26T10:56:39.302Z",
   "items": [
+    {
+      "id": "series-ocharovannye-2026-2026-12-26-10:00",
+      "category": "episodes",
+      "title": "Очарованные: вышла 8 серия (финал)",
+      "body": "Кинопоиск · Сезон 1 · сегодня, суббота",
+      "route": "#/module/cinema/s/ocharovannye-2026",
+      "at": "2026-12-26T13:56:00+03:00"
+    },
     {
       "id": "series-tyazhelyy-lyuks-2026-2026-12-25-10:00",
       "category": "episodes",
