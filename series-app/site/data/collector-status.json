@@ -1,16 +1,14 @@
 {
-  "checkedAt": "2026-12-26T20:29:07.301Z",
-  "status": "partial",
+  "checkedAt": "2026-12-27T03:32:02.728Z",
+  "status": "ready",
   "series": {
     "checked": 68,
-    "updated": 47,
-    "unresolved": 21,
+    "updated": 50,
+    "unresolved": 18,
     "failed": 0,
     "locked": 1,
-    "degraded": 21,
-    "errors": {
-      "kinopoisk:provider_http_402": 21
-    }
+    "degraded": 0,
+    "errors": {}
   },
   "movies": {
     "checked": 0,
