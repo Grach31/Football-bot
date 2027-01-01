@@ -1,19 +1,19 @@
 {
-  "checkedAt": "2027-01-01T00:51:06.441Z",
+  "checkedAt": "2027-01-01T07:46:45.387Z",
   "status": "ready",
   "series": {
-    "checked": 0,
-    "updated": 0,
-    "unresolved": 0,
+    "checked": 68,
+    "updated": 50,
+    "unresolved": 18,
     "failed": 0,
     "locked": 1,
     "degraded": 0,
     "errors": {}
   },
   "movies": {
-    "checked": 142,
-    "updated": 121,
-    "unresolved": 21,
+    "checked": 0,
+    "updated": 0,
+    "unresolved": 0,
     "failed": 0,
     "locked": 0,
     "degraded": 0,

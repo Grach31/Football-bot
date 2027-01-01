@@ -1,7 +1,39 @@
 {
   "version": 1,
-  "updated": "2027-01-01T00:51:22.468Z",
+  "updated": "2027-01-01T07:46:57.799Z",
   "items": [
+    {
+      "id": "series-tyazhelyy-lyuks-2026-2027-01-01-10:00",
+      "category": "episodes",
+      "title": "Тяжёлый люкс: вышла 8 серия (финал)",
+      "body": "Wink · Сезон 1 · сегодня, пятница",
+      "route": "#/module/cinema/s/tyazhelyy-lyuks-2026",
+      "at": "2027-01-01T10:46:00+03:00"
+    },
+    {
+      "id": "series-garri-potter-2027-01-01-10:00",
+      "category": "episodes",
+      "title": "Гарри Поттер: вышла 2 серия",
+      "body": "HBO · Сезон 1 · сегодня, пятница",
+      "route": "#/module/cinema/s/garri-potter",
+      "at": "2027-01-01T10:46:00+03:00"
+    },
+    {
+      "id": "series-kak-priruchit-lisu-2027-01-01-10:00",
+      "category": "episodes",
+      "title": "Как приручить лису: вышла 8 серия (финал)",
+      "body": "Okko · Сезон 2 · сегодня, пятница",
+      "route": "#/module/cinema/s/kak-priruchit-lisu",
+      "at": "2027-01-01T10:46:00+03:00"
+    },
+    {
+      "id": "series-frisco-king-2027-01-01-10:00",
+      "category": "episodes",
+      "title": "Король Фриско: вышла 4 серия",
+      "body": "Paramount+ · Сезон 1 · сегодня, пятница",
+      "route": "#/module/cinema/s/frisco-king",
+      "at": "2027-01-01T10:46:00+03:00"
+    },
     {
       "id": "series-ocharovannye-2026-2026-12-26-10:00",
       "category": "episodes",
