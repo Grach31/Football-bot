@@ -1,21 +1,19 @@
 {
-  "checkedAt": "2027-01-01T22:15:55.340Z",
-  "status": "partial",
+  "checkedAt": "2027-01-02T02:47:51.207Z",
+  "status": "ready",
   "series": {
-    "checked": 68,
-    "updated": 47,
-    "unresolved": 21,
-    "failed": 0,
-    "locked": 1,
-    "degraded": 21,
-    "errors": {
-      "kinopoisk:provider_http_402": 21
-    }
-  },
-  "movies": {
     "checked": 0,
     "updated": 0,
     "unresolved": 0,
+    "failed": 0,
+    "locked": 1,
+    "degraded": 0,
+    "errors": {}
+  },
+  "movies": {
+    "checked": 142,
+    "updated": 121,
+    "unresolved": 21,
     "failed": 0,
     "locked": 0,
     "degraded": 0,
